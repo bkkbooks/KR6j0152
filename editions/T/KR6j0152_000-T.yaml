@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0152/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛頂尊勝陀羅尼
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0974B.xml
+    old_id: T19n0974B
+hash: sha256:d8c624ce31405791a26cb0323dfbc5d5ae95c5bc312ffd5ed13dbedb50c3a55b

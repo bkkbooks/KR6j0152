@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0152/v1
+canonical_location: https://kanripo.org/bkk/KR6j0152/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛頂尊勝陀羅尼
+  identifiers:
+    alt_id:
+    - T19n0974B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0974B.xml
+    old_id: T19n0974B
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0152_000.yaml, hash: 'sha256:d8c624ce31405791a26cb0323dfbc5d5ae95c5bc312ffd5ed13dbedb50c3a55b'}
+  - {seq: 1, filename: KR6j0152_001.yaml, hash: 'sha256:b6bce925c402292f5ed97a9b284c96e7653a96cc4d3d350a9966a7df9408ed8c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0152_001.markers.yaml, hash: 'sha256:498a0554e4d7459c8c73c9f5d304d69a297aef93a35252e9bba5a84846852da6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0152_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1271
+  label: 佛頂尊勝陀羅尼
+  type: juan
+  level: 1
+hash: sha256:c27e95d1d02c13cba66e597655c50c6e45f91b55e3223b136ba53017090c782d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
