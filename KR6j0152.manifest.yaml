@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0152_000.yaml, hash: 'sha256:d8c624ce31405791a26cb0323dfbc5d5ae95c5bc312ffd5ed13dbedb50c3a55b'}
-  - {seq: 1, filename: KR6j0152_001.yaml, hash: 'sha256:b6bce925c402292f5ed97a9b284c96e7653a96cc4d3d350a9966a7df9408ed8c'}
+  - {seq: 1, filename: KR6j0152_001.yaml, hash: 'sha256:39abadcb8e50050ad1e48632892bf53a6acaf74a948f6a05d890dbeb10d2fe26'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0152_001.markers.yaml, hash: 'sha256:498a0554e4d7459c8c73c9f5d304d69a297aef93a35252e9bba5a84846852da6'}
+  - {seq: 0, role: markers, filename: assets/KR6j0152_000.markers.yaml, hash: 'sha256:2f87593b54cd97ceaad7b6870c21012093547557dd32e2ed6a2a5a1a719ede50'}
+  - {seq: 1, role: markers, filename: assets/KR6j0152_001.markers.yaml, hash: 'sha256:aa47dcb2981593264b52b7d569b2068ea875b611e066e9d716830f44e4c5f088'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 佛頂尊勝陀羅尼
   type: juan
   level: 1
-hash: sha256:c27e95d1d02c13cba66e597655c50c6e45f91b55e3223b136ba53017090c782d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b137feb9b7a3fccb69ab0f6bb039e470db6a34a51204add2ef53a0d49c4e0b13
