@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0152/v1
 canonical_location: https://kanripo.org/bkk/KR6j0152/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛頂尊勝陀羅尼
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0152_000.yaml, hash: 'sha256:d8c624ce31405791a26cb0323dfbc5d5ae95c5bc312ffd5ed13dbedb50c3a55b'}
-  - {seq: 1, filename: KR6j0152_001.yaml, hash: 'sha256:39abadcb8e50050ad1e48632892bf53a6acaf74a948f6a05d890dbeb10d2fe26'}
+  - {seq: 1, filename: KR6j0152_001.yaml, hash: 'sha256:5311b10871963d7f6569ec3d9db7ef98034255152ff4140233db3e4c3e2a8f61'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0152_000.markers.yaml, hash: 'sha256:2f87593b54cd97ceaad7b6870c21012093547557dd32e2ed6a2a5a1a719ede50'}
-  - {seq: 1, role: markers, filename: assets/KR6j0152_001.markers.yaml, hash: 'sha256:aa47dcb2981593264b52b7d569b2068ea875b611e066e9d716830f44e4c5f088'}
+  - {seq: 1, role: markers, filename: assets/KR6j0152_001.markers.yaml, hash: 'sha256:b37ced2f9a648751f5a534c669ba6cc0d6242e5434bf7ded15a2740fd3a73178'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 佛頂尊勝陀羅尼
   type: juan
   level: 1
-hash: sha256:b137feb9b7a3fccb69ab0f6bb039e470db6a34a51204add2ef53a0d49c4e0b13
+hash: sha256:3d66bffbab4ee39a4ad7ba6fe4548725f5d7d728e133e97d2924b42b62a2ff19
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
